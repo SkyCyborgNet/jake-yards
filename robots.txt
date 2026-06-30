@@ -1,0 +1,12 @@
+# Instructivos para todos los motores de búsqueda
+User-agent: *
+
+# Permitir la indexación de todo el contenido público
+Allow: /
+
+# Evitar que se indexen archivos de configuración interna (si los hubiera en la raíz)
+Disallow: /config.json
+Disallow: /private/
+
+# Ruta absoluta al mapa del sitio para mejorar el SEO (reemplaza con tu dominio real)
+Sitemap: https://www.tu-dominio-paisajismo.com/sitemap.xml

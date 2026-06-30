@@ -1,0 +1,96 @@
+==========================================================================
+ MANUAL DE CAMBIOS Y CONFIGURACIÓN FINAL - WEB DE PAISAJISMO
+==========================================================================
+
+Este documento contiene la lista exacta de textos, enlaces y configuraciones
+ficticias que se incluyeron en los archivos HTML, CSS y XML. Debes buscar y
+reemplazar estos valores con los datos reales de tu negocio antes de lanzar
+la página web a internet.
+
+--------------------------------------------------------------------------
+1. CAMBIOS EN TODOS LOS ARCHIVOS HTML 
+   (index.html, servicios.html, galeria.html, sobre-nosotros.html, contacto.html)
+--------------------------------------------------------------------------
+
+* Logotipos (Imágenes):
+  Asegúrate de colocar en la raíz del proyecto tus imágenes de logotipo con los 
+  nombres exactos:
+  - 'logo.png': El logotipo con colores normales para el menú superior blanco.
+  - 'logo-blanco.png': Una versión completamente blanca (o clara) para el fondo 
+    oscuro del Pie de Página (Footer).
+  - 'favicon.ico': Tu icono de pestaña (cuadrado, preferentemente 32x32 px).
+
+* Pie de Página (Footer) - Información de Contacto:
+  Busca al final de cada archivo HTML la sección 'columna-footer' y cambia:
+  - "📍 Dirección de la Empresa, Ciudad, Estado" -> Tu dirección física o comercial.
+  - "📞 +1 (555) 012-3456" -> Tu número telefónico de atención.
+  - "✉️ info@tudominio.com" -> Tu correo electrónico corporativo.
+
+--------------------------------------------------------------------------
+2. CAMBIOS ESPECÍFICOS EN 'index.html'
+--------------------------------------------------------------------------
+
+* Sección Breve Sobre Nosotros (Caja de Info Rápida):
+  Busca la etiqueta <span class="telefono-destacado"> y reemplaza:
+  - "+1 (555) 012-3456" -> El teléfono principal donde quieres recibir llamadas.
+
+* Testimonios:
+  Busca la sección 'seccion-testimonios' y cambia los textos de ejemplo 
+  ("- Carlos M." y "- Laura G.") por reseñas reales de tus clientes.
+
+--------------------------------------------------------------------------
+3. CAMBIOS ESPECÍFICOS EN 'contacto.html'
+--------------------------------------------------------------------------
+
+* Atributo Acción del Formulario:
+  Busca la línea: <form action="#" method="POST" ...>
+  - Reemplaza el "#" por la URL de tu script de procesamiento de correos, 
+    o una integración de terceros (como Formspree, FormSubmit, etc.) para que 
+    los mensajes te lleguen a tu bandeja de entrada.
+
+* Datos Directos y Horarios:
+  Modifica los textos dentro de la clase 'bloque-datos-directos':
+  - Los enlaces <a href="tel:..."> y <a href="mailto:..."> con tu teléfono y correo.
+  - Los días y horas en "Horarios de Atención" de acuerdo a tu operación real.
+
+* Integración del Mapa:
+  Busca la clase 'marcador-posicion-mapa'. Actualmente tiene un texto de marcador.
+  - Reemplaza ese texto por el código <iframe> que te proporciona Google Maps 
+    al buscar tu ubicación y seleccionar "Compartir" -> "Incorporar un mapa".
+
+--------------------------------------------------------------------------
+4. CAMBIOS EN ARCHIVOS DE OPTIMIZACIÓN Y SEO
+--------------------------------------------------------------------------
+
+* En 'robots.txt':
+  Busca la última línea y reemplaza la URL ficticia por tu dominio real:
+  - Cambiar: "https://www.tu-dominio-paisajismo.com/sitemap.xml"
+  - Por ejemplo: "https://www.sslandscapingny.com/sitemap.xml" (o tu dominio propio).
+
+* En 'sitemap.xml':
+  Debes hacer un "Buscar y Reemplazar" en todo el documento:
+  - Busca: "https://www.tu-dominio-paisajismo.com/"
+  - Reemplaza por: "https://www.tu-nombre-de-dominio-real.com/"
+  - Revisa las etiquetas <lastmod>2026-06-30</lastmod> y actualízalas con la 
+    fecha real en la que subas los archivos a internet (formato AAAA-MM-DD).
+
+--------------------------------------------------------------------------
+5. REQUISITO DE IMÁGENES EN LA RAÍZ (ESTRUCTURA 100% PLANA)
+--------------------------------------------------------------------------
+
+Para que el diseño visual funcione de inmediato, recuerda guardar tus fotografías
+en la raíz del proyecto respetando exactamente estos nombres de archivo:
+
+- 'hero-principal.jpg'   (Imagen de fondo para las portadas y banners de cabecera)
+- 'servicio-cesped.jpg'   (Fotografía para el servicio de cuidado de césped)
+- 'servicio-diseno.jpg'   (Fotografía para el servicio de diseño de paisajes)
+- 'servicio-limpieza.jpg' (Fotografía para el servicio de limpieza de hojas)
+- 'proyecto-antes-1.jpg'  (Foto antigua del proyecto de portafolio 1)
+- 'proyecto-despues-1.jpg' (Foto del resultado del proyecto de portafolio 1)
+- 'proyecto-antes-2.jpg'  (Foto antigua del proyecto de portafolio 2)
+- 'proyecto-despues-2.jpg' (Foto del resultado del proyecto de portafolio 2)
+
+==========================================================================
+¡Listo! Una vez aplicados estos cambios, tu sitio web estará completamente 
+personalizado y listo para recibir a tus clientes.
+==========================================================================

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Proyectos | Antes y Después de Nuestros Paisajes</title>
+    <!-- Vinculación directa a los archivos CSS en la raíz -->
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="responsivo.css">
+</head>
+<body>
+
+    <!-- Encabezado / Barra de Navegación -->
+    <header class="sitio-header">
+        <div class="contenedor-header">
+            <a href="index.html" class="enlace-logo">
+                <img src="logo.png" alt="Logotipo de Paisajismo" class="logo">
+            </a>
+            
+            <!-- Botón para menú móvil -->
+            <button class="menu-movil-toggle" id="boton-menu" aria-label="Abrir menú">
+                &#9776;
+            </button>
+
+            <nav class="navegacion-principal" id="menu-navegacion">
+                <a href="index.html" class="enlace-nav">Inicio</a>
+                <a href="servicios.html" class="enlace-nav">Servicios</a>
+                <a href="galeria.html" class="enlace-nav activo">Galería</a>
+                <a href="sobre-nosotros.html" class="enlace-nav">Sobre Nosotros</a>
+                <a href="contacto.html" class="enlace-nav boton-nav-contacto">Contáctanos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner de Cabecera de Página -->
+    <section class="seccion-banner-pagina" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('hero-principal.jpg');">
+        <div class="contenido-banner">
+            <h1>Nuestra Galería de Proyectos</h1>
+            <p>El orgullo de nuestro trabajo reflejado en transformaciones reales de áreas verdes.</p>
+        </div>
+    </section>
+
+    <!-- Sección del Portafolio / Galería -->
+    <section class="seccion-galeria-proyectos">
+        <div class="contenedor-bloque">
+            <h2 class="titulo-seccion">Transformaciones Reales</h2>
+            <p class="subtitulo-seccion">Explora el antes y el después de algunos de nuestros proyectos de diseño y mantenimiento más destacados.</p>
+
+            <div class="cuadrilla-galeria">
+                
+                <!-- Proyecto 1 -->
+                <div class="tarjeta-proyecto">
+                    <div class="contenedor-fotos-comparativa">
+                        <div class="foto-proyecto-caja">
+                            <img src="proyecto-antes-1.jpg" alt="Jardín trasero descuidado antes del servicio" class="imagen-galeria-item">
+                            <span class="etiqueta-foto antes">Antes</span>
+                        </div>
+                        <div class="foto-proyecto-caja">
+                            <img src="proyecto-despues-1.jpg" alt="Jardín trasero con césped nuevo y mantillo después del servicio" class="imagen-galeria-item">
+                            <span class="etiqueta-foto despues">Después</span>
+                        </div>
+                    </div>
+                    <div class="info-proyecto-galeria">
+                        <h3>Renovación Total de Jardín Trasero</h3>
+                        <p>Remoción de maleza, nivelación de terreno, instalación de césped en rollos y diseño perimetral de plantas ornamentales.</p>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="tarjeta-proyecto">
+                    <div class="contenedor-fotos-comparativa">
+                        <div class="foto-proyecto-caja">
+                            <img src="proyecto-antes-2.jpg" alt="Fachada comercial sin áreas verdes antes de trabajar" class="imagen-galeria-item">
+                            <span class="etiqueta-foto antes">Antes</span>
+                        </div>
+                        <div class="foto-proyecto-caja">
+                            <img src="proyecto-despues-2.jpg" alt="Fachada comercial con diseño de paisaje moderno" class="imagen-galeria-item">
+                            <span class="etiqueta-foto despues">Después</span>
+                        </div>
+                    </div>
+                    <div class="info-proyecto-galeria">
+                        <h3>Diseño de Paisaje Comercial</h3>
+                        <p>Instalación de parterres limpios con piedra decorativa, mantillo oscuro y arbustos de bajo mantenimiento para un entorno corporativo elegante.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Cierre / Llamado a la Acción en Galería -->
+    <section class="seccion-llamado-galeria">
+        <div class="contenedor-bloque texto-centro">
+            <h2>¿Quieres ver resultados similares en tu propiedad?</h2>
+            <p>Ningún proyecto es demasiado grande o pequeño para nuestro equipo de profesionales.</p>
+            <a href="contacto.html" class="boton boton-primario">Agenda una Inspección Visual Gratis</a>
+        </div>
+    </section>
+
+    <!-- Pie de Página (Footer) -->
+    <footer class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <img src="logo-blanco.png" alt="Logotipo Blanco" class="logo-footer">
+                <p>Tu socio de confianza en el cuidado y diseño de áreas verdes.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="columna-footer">
+                <h3>Contacto</h3>
+                <p>📍 Dirección de la Empresa, Ciudad, Estado</p>
+                <p>📞 +1 (555) 012-3456</p>
+                <p>✉️ info@tudominio.com</p>
+            </div>
+        </div>
+        <div class="barra-derechos">
+            <p>&copy; 2026 Todos los derechos reservados. Diseñado para la excelencia en paisajismo.</p>
+        </div>
+    </footer>
+
+    <!-- Vinculación directa al script JavaScript en la raíz -->
+    <script src="main.js"></script>
+</body>
+</html>

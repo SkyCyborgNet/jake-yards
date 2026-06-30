@@ -1,0 +1,27 @@
+mi-proyecto-paisajismo/
+├── index.html                  # Página de inicio
+├── servicios.html              # Catálogo de servicios
+├── galeria.html                # Portafolio visual
+├── sobre-nosotros.html         # Quiénes somos y cobertura
+├── contacto.html               # Formulario y datos de contacto
+│
+├── estilos.css                 # Todo el diseño y estilos visuales
+├── responsivo.css              # Ajustes para celulares y tablets
+├── main.js                     # Menú móvil y validaciones de formularios
+│
+├── favicon.ico                 # Icono de la pestaña
+├── robots.txt                  # Configuración para Google
+├── sitemap.xml                 # Mapa del sitio
+│
+├── logo.png                    # Logotipo principal
+├── logo-blanco.png             # Variante de logotipo para fondos oscuros
+├── hero-principal.jpg          # Imagen de portada de la página de inicio
+│
+├── servicio-cesped.jpg         # Imagen ilustrativa de corte de césped
+├── servicio-diseno.jpg         # Imagen ilustrativa de diseño de jardines
+├── servicio-limpieza.jpg       # Imagen ilustrativa de limpieza estacional
+│
+├── proyecto-antes-1.jpg        # Foto de portafolio (Antes)
+├── proyecto-despues-1.jpg       # Foto de portafolio (Después)
+├── proyecto-antes-2.jpg        # Foto de portafolio (Antes)
+└── proyecto-despues-2.jpg       # Foto de portafolio (Después)

@@ -1,0 +1,154 @@
+/* ==========================================================================
+   1. TABLETAS Y DISPOSITIVOS MEDIANOS (MÁXIMO 992px)
+   ========================================================================== */
+@media screen and (max-width: 992px) {
+    /* Ajustes generales de bloques */
+    .contenedor-bloque, .contenedor-bloque-servicios {
+        padding: 40px 0;
+    }
+
+    .contenedor-dos-columnas {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* Reducción de tamaños tipográficos */
+    .contenido-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .titulo-seccion {
+        font-size: 2rem;
+    }
+
+    /* Cuadrículas que pasan de 3 columnas a apilado vertical o 2 columnas si es cómodo */
+    .cuadrilla-servicios, .cuadrilla-testimonios, .cuadrilla-valores {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Ajuste en página Servicios: rompe el efecto espejo */
+    .bloque-servicio-item, .bloque-servicio-item.inverso {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+    }
+
+    .imagen-servicio-completa {
+        height: 300px;
+    }
+
+    .lista-caracteristicas li {
+        display: inline-block;
+        margin: 5px 15px;
+    }
+
+    /* Galería: las fotos comparativas se apilan */
+    .contenedor-fotos-comparativa {
+        flex-direction: column;
+    }
+
+    .imagen-galeria-item {
+        height: 280px;
+    }
+
+    /* Contacto */
+    .columna-formulario-contacto, .columna-info-contacto {
+        width: 100%;
+    }
+}
+
+/* ==========================================================================
+   2. MENÚ MÓVIL (MÁXIMO 768px) - INTERRUPTOR DE NAVEGACIÓN
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+    /* Activar botón hamburguesa */
+    .menu-movil-toggle {
+        display: block;
+    }
+
+    /* Transformar el menú en un panel desplegable oculto por defecto */
+    .navegacion-principal {
+        display: none; /* Controlado mediante JS agregando una clase activa */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-blanco);
+        padding: 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        gap: 15px;
+        text-align: center;
+        border-top: 1px solid #eee;
+    }
+
+    /* Clase que inyectará JavaScript para mostrar el menú */
+    .navegacion-principal.mostrar {
+        display: flex;
+    }
+
+    .enlace-nav {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .boton-nav-contacto {
+        display: block;
+        width: 100%;
+    }
+
+    /* Hero */
+    .contenido-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .contenido-hero p {
+        font-size: 1rem;
+    }
+
+    .acciones-hero {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .boton {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Footer */
+    .contenedor-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .columna-footer h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* ==========================================================================
+   3. TELÉFONOS PEQUEÑOS (MÁXIMO 480px)
+   ========================================================================== */
+@media screen and (max-width: 480px) {
+    .contenido-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .titulo-seccion {
+        font-size: 1.6rem;
+    }
+
+    .contenedor-header {
+        padding: 10px 0;
+    }
+
+    .logo {
+        height: 40px;
+    }
+}
